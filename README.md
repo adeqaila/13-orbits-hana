@@ -8,8 +8,11 @@ Thirteen planets drift onto the auction table, one orbit at a time.
 You and three rival drafters — Vega, Orin, Lyra — bid energy to win
 each world: Ember Prime, Tideworld, Verdania, Obsidian, Nova Child,
 the Last Orbit. Every planet carries an element (🔥💧🌿💨🪨✨);
-collecting a pair of one element adds a bonus, a trio completes the
-set for a big swing. Energy cells in your hand refill your bidding
+suit triangle 🔥 beats 🌿 beats 💧 beats 🔥: a pair adds +4, a trio
++12, and one planet of each suit completes a Combo for +7. Each bid
+fills your Meter (0/3); at 3/3 your next raise is discounted. Rival
+seats show readable intent — hunting a trio, needing a suit for the
+combo, or saving energy. Energy cells in your hand refill your bidding
 power, but unspent energy also scores — so every bid is a wager
 against the planets still to come.
 
