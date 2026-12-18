@@ -2,33 +2,33 @@
 <title>13 ORBITS — Draft a Planet, Outbid the Table</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#070b1d;color:#f4ecd8;overflow:hidden}
-#app{width:1280px;height:800px;margin:auto;position:relative;background:radial-gradient(circle at 50% 42%,#1d2b5c 0,#0b1230 45%,#05081a 78%)}
+#app{width:1280px;height:720px;margin:auto;position:relative;background:radial-gradient(circle at 50% 42%,#1d2b5c 0,#0b1230 45%,#05081a 78%)}
 .star{position:absolute;border-radius:50%;background:#fff;opacity:.8}
 header{display:flex;justify-content:space-between;align-items:center;padding:18px 28px}
 h1{margin:0;font-size:44px;letter-spacing:6px}h1 span{color:#ffb347}.sub{font-style:italic;color:#c9d4ff}
 .pill{border:1px solid #ffb347;border-radius:999px;padding:8px 16px;background:#141d42}
-#table{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:620px;height:430px;border:3px solid #8ea2ff;border-radius:50%;background:radial-gradient(ellipse,#27356e,#111a3d 70%);box-shadow:0 0 60px #334}
+#table{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:620px;height:390px;border:3px solid #8ea2ff;border-radius:50%;background:radial-gradient(ellipse,#27356e,#111a3d 70%);box-shadow:0 0 60px #334}
 .orbitring{position:absolute;border:1px dashed #ffffff44;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
 #center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;width:300px}
 #planet{width:150px;height:150px;border-radius:50%;margin:auto;box-shadow:inset -28px -18px 40px #0009,0 0 45px #ffb34766;position:relative}
 #planet:after{content:"";position:absolute;left:-42px;right:-42px;top:64px;height:22px;border:5px solid #ffffff55;border-radius:50%;transform:rotate(-12deg)}
 #lot{font-size:30px;margin-top:14px}#lotinfo{color:#ffd98a}
 .seat{position:absolute;width:230px;background:#101838ee;border:1px solid #5f73c9;border-radius:16px;padding:12px}
-.seat b{font-size:20px}.seat .cards{font-size:26px;letter-spacing:3px}.seat.active{outline:3px solid #ffb347}
-#s0{left:28px;bottom:118px}#s1{left:28px;top:118px}#s2{right:28px;top:118px}#s3{right:28px;bottom:118px}
+.seat b{font-size:20px}.intent{color:#ffd98a;font-size:15px;font-style:italic}.meterbar{height:10px;background:#26336b;border-radius:99px;overflow:hidden;margin-top:4px}.meterfill{height:100%;background:#ffb347}.seat .cards{font-size:26px;letter-spacing:3px}.seat.active{outline:3px solid #ffb347}
+#s0{left:28px;bottom:150px}#s1{left:28px;top:108px}#s2{right:28px;top:108px}#s3{right:28px;bottom:150px}
 #hand{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:10px}
-.card{width:104px;height:142px;border-radius:12px;background:linear-gradient(160deg,#fff8e6,#e8d9ae);color:#1b2140;padding:9px;cursor:pointer;box-shadow:0 8px 18px #0008;transition:.15s}
+.card{width:104px;height:118px;border-radius:12px;background:linear-gradient(160deg,#fff8e6,#e8d9ae);color:#1b2140;padding:9px;cursor:pointer;box-shadow:0 8px 18px #0008;transition:.15s}
 .card:hover{transform:translateY(-12px)}.card .v{font-size:34px;font-weight:bold}.card .n{font-weight:bold}.card .e{font-size:28px}
-#actions{position:absolute;left:50%;bottom:166px;transform:translateX(-50%);display:flex;gap:10px}
+#actions{position:absolute;left:50%;bottom:140px;transform:translateX(-50%);display:flex;gap:10px}
 button{font:inherit;font-size:19px;padding:10px 22px;border-radius:999px;border:0;background:#ffb347;color:#201400;cursor:pointer;font-weight:bold}
-button.ghost{background:#26336b;color:#fff}#msg{position:absolute;left:50%;top:104px;transform:translateX(-50%);font-size:21px;color:#ffd98a;text-shadow:0 2px 8px #000}
+button.ghost{background:#26336b;color:#fff}#msg{position:absolute;left:50%;top:92px;transform:translateX(-50%);font-size:21px;color:#ffd98a;text-shadow:0 2px 8px #000}
 #overlay{position:absolute;inset:0;background:#05081acc;display:none;place-items:center;text-align:center;z-index:5}
 #overlay .box{background:#131c44;border:2px solid #ffb347;border-radius:24px;padding:36px 54px;max-width:760px}
 #overlay h2{font-size:52px;margin:0 0 12px}
 </style></head><body><div id="app">
 <header><div><h1>13 <span>ORBITS</span></h1><div class="sub">Draft a planet. Outbid the table. Complete the system.</div></div>
-<div class="pill" id="round">Orbit 1 / 13</div><div class="pill" id="score">Score 0</div></header>
-<div id="msg">Bid energy to win the planet — sets of an element multiply.</div>
+<div class="pill" id="round">Orbit 1 / 13</div><div class="pill" id="triangle">🔥 beats 🌿 beats 💧 beats 🔥</div><div class="pill" id="meter">Meter ⚡ 0/3</div><div class="pill" id="score">Score 0</div></header>
+<div id="msg">Suit triangle 🔥&gt;🌿&gt;💧&gt;🔥 · one of each suit = Combo +7 · fill Meter 3/3 for a free raise.</div>
 <div id="table"><div class="orbitring" style="width:520px;height:340px"></div><div class="orbitring" style="width:400px;height:250px"></div>
 <div id="center"><div id="planet"></div><div id="lot"></div><div id="lotinfo"></div></div></div>
 <div class="seat" id="s1"></div><div class="seat" id="s2"></div><div class="seat" id="s3"></div><div class="seat" id="s0"></div>
